@@ -1,0 +1,47 @@
+:root{
+  --lt-primary: var(--color-blue-600);
+  --lt-primary-500: var(--color-blue-500);
+  --lt-accent: #FFD43B;
+  --lt-accent-600: #f4c400;
+  --lt-muted: var(--color-blue-100);
+}
+
+/* Global background */
+body{
+  background: linear-gradient(to bottom right, var(--lt-muted), rgba(255,255,255,0.96));
+}
+
+/* Header */
+.header-primary{ background: var(--lt-primary); color: white; }
+
+/* Hero */
+.hero-primary{ background: linear-gradient(135deg, var(--lt-primary-500), var(--lt-primary)); color: white; }
+.hero-accent-badge{ background: rgba(255,255,255,0.06); color: white; }
+
+/* Buttons */
+.btn-primary{ background: var(--lt-primary); color: white; }
+.btn-primary:hover{ filter: brightness(0.9); }
+
+/* Small accent elements */
+.icon-accent{ background: rgba(255,255,255,0.92); }
+.icon-accent svg, .icon-accent *{ color: var(--lt-primary); }
+
+.avatar-bg{ background: var(--lt-primary); color: white; }
+.badge{ background: rgba(255,255,255,0.92); color: var(--lt-primary); font-weight:600 }
+.lead-badge{ background: rgba(255,255,255,0.92); color: var(--lt-primary); }
+
+/* Table and cards hover */
+.table-row-hover:hover, .mobile-card-hover:hover{ background: var(--lt-muted); }
+
+/* Input focus uses tailwind ring but ensure color */
+.focus-ring-primary:focus{ --tw-ring-color: var(--lt-primary); }
+
+/* Accent highlights (yellow) */
+.accent-pill{ background: var(--lt-accent); color: rgba(0,0,0,0.85); font-weight:700 }
+
+/* Utility small tweaks */
+.header-brand h1{ color: white }
+
+@media (prefers-color-scheme: dark){
+  body{ background: linear-gradient(to bottom right, rgba(10,20,40,0.8), rgba(5,10,20,0.9)); }
+}
